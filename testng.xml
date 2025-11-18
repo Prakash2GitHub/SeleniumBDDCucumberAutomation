@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Automation Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="TestNGExamples.MyTestListener"/>
+    </listeners>
+<!--    <groups>-->
+<!--        <run>-->
+<!--            <include name="sanity"/>-->
+<!--        </run>-->
+<!--    </groups>-->
+    <test name="Login Test">
+        <classes>
+            <class name="TestNGExamples.AssertionExamples"/>
+            <class name="TestNGExamples.Annotationexamples"/>
+            <class name="TestNGExamples.DataProviderExamples"/>
+        </classes>
+    </test>
+</suite>
